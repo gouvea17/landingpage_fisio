@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fisioterapia | Gabriel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)), 
+                        url('https://images.unsplash.com/photo-1559757148-5e995136c87b?ixlib=rb-4.0.3&auto=format&fit=crop&q=80') center/cover no-repeat;
+        }
+        .foto-placeholder {
+            border: 5px solid #10b981;
+            box-shadow: 0 20px 25px -5px rgb(16 185 129 / 0.2);
+        }
+    </style>
+</head>
+<body class="font-sans">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-hand-holding-heart text-3xl text-emerald-600"></i>
+                <div class="text-2xl font-bold text-gray-800">Fisioterapia</div>
+            </div>
+            <div class="hidden md:flex gap-8 text-gray-700 font-medium">
+                <a href="#sobre" class="hover:text-emerald-600">Sobre o curso</a>
+                <a href="#diferenciais" class="hover:text-emerald-600">Por que escolher a gente</a>
+                <a href="#contato" class="hover:text-emerald-600">Quero me matricular</a>
+            </div>
+            <a href="#contato" class="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-3 rounded-full font-semibold transition">
+                Falar comigo
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-bg text-white py-28 min-h-[650px] flex items-center">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <p class="text-emerald-300 font-medium mb-3">Olá, eu sou o Gabriel</p>
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+                    Transformando vidas através da <span class="text-emerald-400">Fisioterapia</span>
+                </h1>
+                <p class="text-xl text-gray-200 mb-8">
+                    Escolhi Fisioterapia porque acredito que o movimento é vida. Aqui eu vou te ajudar a se formar com excelência técnica, 
+                    muita prática e, principalmente, com um olhar humano para o paciente. 
+                    Minha missão é formar profissionais que realmente façam a diferença na vida das pessoas.
+                </p>
+                
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contato" class="bg-emerald-600 hover:bg-emerald-700 px-8 py-4 rounded-2xl text-lg font-semibold transition inline-block">
+                        Quero fazer parte disso
+                    </a>
+                    <a href="#sobre" class="border-2 border-white hover:bg-white/10 px-8 py-4 rounded-2xl text-lg font-semibold transition inline-block">
+                        Conhecer o curso
+                    </a>
+                </div>
+            </div>
+
+            <!-- === SUA FOTO - FORMATO INICIAL === -->
+<div class="flex justify-center md:justify-end">
+    <div class="foto-placeholder bg-white p-4 rounded-3xl max-w-[340px]">
+        <img src="CBMa7 (1).jpg" 
+             alt="Gabriel - Fisioterapeuta" 
+             class="w-full h-full object-cover rounded-2xl">
+    </div>
+</div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Mais que um curso, uma realização pessoal</h2>
+                <p class="text-lg text-gray-600 max-w-xl mx-auto">
+                    Formamos fisioterapeutas competentes, éticos e apaixonados por cuidar do próximo.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow-sm text-center">
+                    <h3 class="text-2xl font-semibold mb-2">4 anos</h3>
+                    <p class="text-gray-600">Com prática clínica desde o primeiro semestre</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-sm text-center">
+                    <h3 class="text-2xl font-semibold mb-2">Teoria + Prática</h3>
+                    <p class="text-gray-600">Clínica escola e estágios supervisionados</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-sm text-center">
+                    <h3 class="text-2xl font-semibold mb-2">Propósito</h3>
+                    <p class="text-gray-600">Devolver qualidade de vida e movimento às pessoas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section id="diferenciais" class="py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">O que torna nosso curso especial</h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="flex gap-6">
+                    <div>
+                        <h4 class="font-semibold text-xl mb-2">Turmas pequenas</h4>
+                        <p class="text-gray-600">Para que você receba atenção individualizada.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div>
+                        <h4 class="font-semibold text-xl mb-2">Laboratórios modernos</h4>
+                        <p class="text-gray-600">Equipamentos de última geração para sua formação prática.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div>
+                        <h4 class="font-semibold text-xl mb-2">Professores experientes</h4>
+                        <p class="text-gray-600">Com vivência clínica real e dedicação ao ensino.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div>
+                        <h4 class="font-semibold text-xl mb-2">Alta empregabilidade</h4>
+                        <p class="text-gray-600">Nossos alunos se destacam no mercado de trabalho.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contato" class="bg-emerald-700 text-white py-24">
+        <div class="max-w-2xl mx-auto text-center px-6">
+            <h2 class="text-4xl font-bold mb-6">Vamos conversar?</h2>
+            <p class="text-xl mb-10">
+                Se você também sente que tem vocação para cuidar das pessoas e quer uma formação de qualidade, 
+                eu vou adorar te receber no nosso curso de Fisioterapia.
+            </p>
+            
+            <div class="bg-white/10 backdrop-blur rounded-3xl p-10">
+                <form class="space-y-5">
+                    <input type="text" placeholder="Seu nome" class="w-full px-6 py-4 rounded-2xl bg-white/20 border border-white/30 focus:outline-none placeholder:text-white/70">
+                    <input type="email" placeholder="Seu e-mail" class="w-full px-6 py-4 rounded-2xl bg-white/20 border border-white/30 focus:outline-none placeholder:text-white/70">
+                    <input type="tel" placeholder="Seu WhatsApp" class="w-full px-6 py-4 rounded-2xl bg-white/20 border border-white/30 focus:outline-none placeholder:text-white/70">
+                    <button type="submit" class="w-full bg-white text-emerald-700 font-bold py-5 rounded-2xl text-lg hover:bg-emerald-50 transition">
+                        Quero falar com vocês
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 text-center">
+        <p class="text-xl font-medium text-white">Fisioterapia - Faculdade</p>
+        <p class="mt-2">© 2026 • Feito com paixão por quem quer transformar vidas</p>
+    </footer>
+
+</body>
+</html>
